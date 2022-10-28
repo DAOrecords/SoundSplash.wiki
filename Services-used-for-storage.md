@@ -15,8 +15,14 @@ We are using my account ( `ottpeter` ) here as well. It's not clear to me what i
 
 ![SecondInfura](https://ipfs.io/ipfs/QmcJvqpkfb5GRvqWPbGKtvm3YPYnKudi3QYhj8aqiHgLzj)  
 
+Infura also uses API keys, the _project_id_ and the secret is stored in the same .env file.
 
 ## Crust
+We are trying to pin the content on the Crust network three times, for redundancy. Here we are using a _mnemonic_ for access. The mnemonic is in the same .env file. It's not obvious whether we still have credit in their system our not, although the pinning operations are going through. Most likely we have, but their UI is not very intuitive. https://app.crust.network/#/accounts  
 
+![CrustMain](https://ipfs.io/ipfs/QmWzH9BnN5ZetV3d1rwukT4yfAfymgRuCAjoPWK2USZwbh)  
 
+![CrustSubscan](https://ipfs.io/ipfs/QmQkvh3wMS9g8WS18RVbsKy4rCR1gjB7eTBhyPnp4FHDJW)
+
+## Related Code
 The code where the pinning happens is [here](https://github.com/DAOrecords/SoundSplash/blob/master/backend/utils/ipfs.js#L32)
