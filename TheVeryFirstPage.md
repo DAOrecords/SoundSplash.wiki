@@ -2,7 +2,7 @@ This is the first Wiki page, it will be deleted most likely, I have no idea how 
 
 Things we need to talk about:
 
- * where NFTS are stored (Pinata and things like that)
+ * where NFTS are stored (Pinata and things like that) DONE
  * how the server is set up
  * the IPFS service
  * IPFS
