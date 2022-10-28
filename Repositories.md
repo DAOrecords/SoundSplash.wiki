@@ -7,7 +7,7 @@ This is the repository that we created on the MetaBUILD hackathon. We don't upda
 ## SoundSplash
 Link: https://github.com/DAOrecords/SoundSplash  
 We created this repository when we did the Sound Splash event series, with 12 NFT drops. This is a fork of FonoRoot. This is currently the most central repository. The _MyNFTs_ and _StoreFront_ development is also happening here. The folder structure is:
- * `backend` - this is the backend software that is written in ExpressJS. Currently it is handling adding files to IPFS (when minting), fetching media and serving it to the front end (when image is displayed, music is played), connection to SQL database. 
+ * `backend` - this is the backend software that is written in ExpressJS. Currently it is handling adding files to IPFS (when minting), fetching media and serving it to the front end (when image is displayed, music is played), connection to [SQL database](https://github.com/DAOrecords/SoundSplash/wiki/SQL-Database). 
  * `contract` - the FonoRoot smart contract, written in Rust. It handles NFT minting, but the artist info is not on the blockchain currently, that is handled by the backend.
  * `src` - front end written in React, [create-near-app](https://www.npmjs.com/package/create-near-app) was used for set up. SoundSplash front end still can be found here, but the DAOrecords main site is also here, as much as it exists at this point. This means the Storefront and the MyNFTs page.
 
