@@ -5,7 +5,7 @@ Link: https://github.com/DAOrecords/FonoRoot
 This is the repository that we created on the MetaBUILD hackathon. We don't update it anymore.
 
 ## SoundSplash
-Link: https://github.com/DAOrecords/SoundSplash
+Link: https://github.com/DAOrecords/SoundSplash  
 We created this repository when we did the Sound Splash event series, with 12 NFT drops. This is a fork of FonoRoot. This is currently the most central repository. The _MyNFTs_ and _StoreFront_ development is also happening here. The folder structure is:
  * `backend` - this is the backend software that is written in ExpressJS. Currently it is handling adding files to IPFS (when minting), fetching media and serving it to the front end (when image is displayed, music is played), connection to SQL database. 
  * `contract` - the FonoRoot smart contract, written in Rust. It handles NFT minting, but the artist info is not on the blockchain currently, that is handled by the backend.
@@ -19,5 +19,5 @@ In this repository, there are different **branches**, like `site-metajax`, `site
 Deployment is happening from the `site-` branches, not from `master`.
 
 ## SoundSplash-template
-Link: https://github.com/DAOrecords/SoundSplash-template
+Link: https://github.com/DAOrecords/SoundSplash-template  
 Here the idea is very similar to Troaco-template, but this is for single-style drops. This repository was also forked from SoundSplash and then cleaned. We could say that this is the real SoundSplash, `site-soundsplash` branch was created to store the SoundSplash drop, and the _SoundSplash_ repository is evolving into the Platform. Or Console. Probably the _SoundSplash_ repository should be renamed, or a new repository should be created.
