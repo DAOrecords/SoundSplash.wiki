@@ -17,3 +17,7 @@ This repository was created by forking SoundSplash. It was somewhat cleaned up, 
 The `contract` folder should contain that version of the smart contract, that was used when we did the original minting. This can be important in the future, because certain drops can be incompatible with each other. Meaning, there can be an upgrade in the smart contract code that, if shipped to the old code, will break it. Because of that, that version of the smart contract should be coupled to the drop that was used when minting was done.  
 In this repository, there are different **branches**, like `site-metajax`, `site-rarevandal`. The idea is, that every time a drop is done, we are merging the branch to `master`, thus updating the `master` with recent changes/fixes. Altough the previous drops won't be effected by this, so, in case there is a serious bug, we would need to manually fix that bug in all branches.  
 Deployment is happening from the `site-` branches, not from `master`.
+
+## SoundSplash-template
+Link: https://github.com/DAOrecords/SoundSplash-template
+Here the idea is very similar to Troaco-template, but this is for single-style drops. This repository was also forked from SoundSplash and then cleaned. We could say that this is the real SoundSplash, `site-soundsplash` branch was created to store the SoundSplash drop, and the _SoundSplash_ repository is evolving into the Platform. Or Console. Probably the _SoundSplash_ repository should be renamed, or a new repository should be created.
