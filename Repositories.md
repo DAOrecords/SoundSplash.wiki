@@ -23,3 +23,7 @@ Deployment is happening from the `site-` branches, not from `master`.
 ## SoundSplash-template
 Link: https://github.com/DAOrecords/SoundSplash-template  
 Here the idea is very similar to Troaco-template, but this is for single-style drops. This repository was also forked from SoundSplash and then cleaned. We could say that this is the real SoundSplash, `site-soundsplash` branch was created to store the SoundSplash drop, and the _SoundSplash_ repository is evolving into the Platform. Or Console. Probably the _SoundSplash_ repository should be renamed, or a new repository should be created.
+
+## FonoRoot-DAO
+Link: https://github.com/DAOrecords/FonoRoot-DAO  
+This is a fork of [Sputnik DAO](https://github.com/near-daos/sputnik-dao-contract), this will be the owner of the minting contracts. The revenue table, and anything about money, will be moved here, the FonoRoot contract will only contain NFT related info, management will happen through this contract.
