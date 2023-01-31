@@ -5,6 +5,8 @@ We are using nginx to serve the front end.
 ## Nginx Config Files
 The nginx config files are stored at this path:
 `/etc/nginx/conf.d/`
+After creating a new config file by copying one of the existing file and changing the subdomain everywhere in the file, reload nginx.
+`nginx -s reload`
 
 ## The Website Files
 The website files are in the traditional `/var/www/html/` folder, we have a folder for each sub-domain, usually, a new drop is a new sub-domain.
