@@ -20,9 +20,13 @@ The `contract` folder should contain that version of the smart contract, that wa
 In this repository, there are different **branches**, like `site-metajax`, `site-rarevandal`. The idea is, that every time a drop is done, we are merging the branch to `master`, thus updating the `master` with recent changes/fixes. Altough the previous drops won't be effected by this, so, in case there is a serious bug, we would need to manually fix that bug in all branches.  
 Deployment is happening from the `site-` branches, not from `master`.
 
-## SoundSplash-template
-Link: https://github.com/DAOrecords/SoundSplash-template  
-Here the idea is very similar to Troaco-template, but this is for single-style drops. This repository was also forked from SoundSplash and then cleaned. We could say that this is the real SoundSplash, `site-soundsplash` branch was created to store the SoundSplash drop, and the _SoundSplash_ repository is evolving into the Platform. Or Console. Probably the _SoundSplash_ repository should be renamed, or a new repository should be created.
+## General-template
+Link: https://github.com/DAOrecords/General-template
+Idea is similar to Troaco. This used to be called SoundSplash-template, but it was renamed (this is whyhttps://github.com/DAOrecords/Soundsplah-template  will redirect to General-template).  
+This repository was also forked from SoundSplash and then cleaned. SoundSplash is now here, `site-soundsplash` branch was created to store the SoundSplash drop, and the _SoundSplash_ repository is evolving into the Platform. Or Console. Probably the _SoundSplash_ repository should be renamed, or a new repository should be created.
+This is the template that we are currently using, there are 3 drop templates: _Album_, _Mixtape_, and _Single_. This is explained in `App.js` under the comment `{/** NFT Landing Page Examples */}`.
+
+
 
 ## FonoRoot-DAO
 Link: https://github.com/DAOrecords/FonoRoot-DAO  
