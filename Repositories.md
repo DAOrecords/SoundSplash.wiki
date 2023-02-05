@@ -24,7 +24,7 @@ Deployment is happening from the `site-` branches, not from `master`.
 Link: https://github.com/DAOrecords/General-template  
 Idea is similar to Troaco. This used to be called SoundSplash-template, but it was renamed (this is why https://github.com/DAOrecords/Soundsplah-template  will redirect to General-template).  
 This repository was also forked from SoundSplash and then cleaned. SoundSplash is now here, `site-soundsplash` branch was created to store the SoundSplash drop, and the _SoundSplash_ repository is evolving into the Platform. Or Console. Probably the _SoundSplash_ repository should be renamed, or a new repository should be created.
-This is the template that we are currently using, there are 3 drop templates: _Album_, _Mixtape_, and _Single_. This is explained in `App.js` under the comment `{/** NFT Landing Page Examples */}`.
+This is the template that we are currently using, there are 3 drop templates: _Album_, _Mixtape_, and _Single_. This is explained in `App.js` under the comment `{/** NFT Landing Page Examples */}`. The `backend` folder was removed here as well.
 
 
 
